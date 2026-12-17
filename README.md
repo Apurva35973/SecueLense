@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SecuLense · Financial Research Platform
 
 SecuLense is an executive financial research and corporate disclosure intelligence platform built on **React 18+**, **FastAPI**, **Apache Spark (PySpark)**, and **Databricks Delta Lake**. 
@@ -81,3 +82,7 @@ The platform provides 10 purpose-built research workspaces:
 3. `tests/test_local_auth.py`: PBKDF2 hashing (310,000 rounds), session tokens, and access control.
 4. `tests/test_dataset_loader.py`: Temporal event return joins and dataset bundle validation.
 5. `tests/test_pipeline.py`: Section extraction, paragraph sequence diffing, and risk scoring.
+=======
+# SecueLense
+SecuLense is an AI-powered financial intelligence platform that analyzes SEC filings and stock market data using NLP and Machine Learning to identify disclosure changes, assess financial risks, and predict stock volatility and potential drawdowns.
+>>>>>>> 3a5c28f048ec12956ee233d5a602d7274f487e95
